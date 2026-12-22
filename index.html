@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#160f24"><title>Hala's Secret World 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient a1"></div><div class="ambient a2"></div>
+  <header class="top"><div class="brand"><span class="brand-heart">♥</span><span>HALA <b>SECRET WORLD</b></span></div><span class="online"><i></i> عالمكم الخاص</span></header>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">✦ عالم صغير معمول مخصوص ✦</div>
+      <h1>أهلًا يا <em>هالة</em> 💗</h1>
+      <p>هنا الضحك له حكاية… وكل إجابة ممكن تخبّي مفاجأة.</p>
+      <div class="hero-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="big-heart">♥</div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span></div>
+    </section>
+
+    <section class="panel" id="entryPanel">
+      <label for="playerName">اسمك في اللعبة</label>
+      <input id="playerName" maxlength="18" placeholder="اكتبي اسمك أو اسم دلعك" value="هالة">
+      <div class="mode-grid">
+        <button class="mode-card selected" id="soloBtn"><span>🌷</span><b>ألعب لوحدي</b><small>تحديات ومفاجآت خاصة</small></button>
+        <button class="mode-card" id="duoBtn"><span>💞</span><b>نلعب سوا</b><small>غرفة تجمعكم من موبايلين</small></button>
+      </div>
+      <div id="roomControls" class="room-controls hidden">
+        <button class="secondary" id="createRoom">＋ إنشاء غرفة</button>
+        <div class="join-row"><input id="roomCode" maxlength="6" placeholder="كود الغرفة"><button class="secondary" id="joinRoom">دخول</button></div>
+        <small class="hint">واحد ينشئ الغرفة ويبعت الكود للتاني.</small>
+      </div>
+      <button class="primary" id="startSolo">ابدئي المغامرة <span>←</span></button>
+      <p class="notice" id="entryNotice" role="status"></p>
+    </section>
+
+    <section class="panel game hidden" id="gamePanel">
+      <div class="game-head"><div><span class="eyebrow" id="stageLabel">المرحلة 1</span><h2 id="gameTitle">اختاري مغامرتك</h2></div><div class="score">⭐ <b id="score">0</b></div></div>
+      <div class="progress"><span id="progressBar"></span></div>
+      <div class="question-card">
+        <div class="question-icon" id="questionIcon">🎀</div>
+        <h3 id="questionText"></h3>
+        <div class="answers" id="answers"></div>
+      </div>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+      <div class="game-actions"><button class="secondary hidden" id="nextQuestion">كمّلي ✨</button><button class="text-btn" id="leaveGame">رجوع</button></div>
+    </section>
+
+    <section class="panel hidden" id="roomPanel">
+      <div class="eyebrow">غرفتكم الخاصة</div><h2>مستنيين بعض 💞</h2>
+      <p>ابعتي الكود للشخص التاني عشان يدخل نفس الغرفة.</p>
+      <div class="room-code" id="roomCodeDisplay">------</div>
+      <button class="secondary" id="copyCode">نسخ الكود</button>
+      <p class="notice" id="roomStatus">في انتظار اللاعب التاني…</p>
+      <button class="primary hidden" id="startDuo">ابدأوا اللعب ❤️</button>
+    </section>
+
+    <section class="panel hidden ending" id="endingPanel">
+      <div class="end-heart">♥</div><div class="eyebrow">وصلتي لنهاية المغامرة</div><h2>فيه هدية مخصوص ليكي يا هالة</h2>
+      <p class="love-note">يا هالة، وسط زحمة الأيام وتفاصيلها، وجودك بيخلّي للحاجات طعم أحلى. أتمنى تفضلي دايمًا بتضحكي، وتلاقي في كل يوم سبب جديد يفرّح قلبك. وإوعي تنسي إن فيه حد بيحب يشوفك مبسوطة… وبيختار يفرّحك كل مرة. ❤️</p>
+      <p class="signature">من شخص شايفك حكاية جميلة 💗</p>
+      <button class="primary" id="replay">نلعب من جديد</button>
+    </section>
+    <footer>صُنع بحب… عشان ابتسامتك <span>♥</span></footer>
+  </main>
+  <div class="toast" id="toast"></div>
+  <script type="module" src="app.js"></script>
+</body></html>
